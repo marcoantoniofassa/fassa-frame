@@ -62,6 +62,8 @@ Use os gates da stack escolhida. HyperFrames: lint, check e render com versão f
 
 Mantenha medidas brutas e exceções justificadas; não remova checks para fazer o relatório passar. Reavalie a política quando o corte mudar. Verifique movimento e áudio além de frames, palavras e números, máscaras, sincronismo, duração e true peak após encoding. Um teste sintético, um frame ou detector isolado só valida o que efetivamente exercitou.
 
+Capa: o primeiro quadro decodificado vira a miniatura no WhatsApp, no Finder e nos players, então ele nunca pode ser preto, fade ou meio de transição. Antes de exportar, defina a capa: o quadro mais forte do material ou uma capa própria no estilo do vídeo. Uma pergunta que o vídeo responde costuma prender mais que um título. Se o briefing não indicar o caminho, pergunte ao usuário. Coloque a capa no quadro 0 e embuta também como capa do MP4 (`-map 0 -map 1 -c copy -disposition:v:1 attached_pic`). Confira decodificando o quadro 0 do export.
+
 Entregue arquivo local, projeto/script reproduzível, mudanças realizadas, checks executados e limitações. Registro de direitos e envio externo: [rights](references/rights.md). Editar não implica publicar. Não envie material, gere mídia paga, instale outra stack ou faça atualização global apenas porque uma ferramenta existe; use a autorização e o escopo da tarefa.
 
 ## Distribuição de código
